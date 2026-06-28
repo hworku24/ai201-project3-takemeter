@@ -1,0 +1,3 @@
+takemeter-model/
+*.env
+__pycache__/
